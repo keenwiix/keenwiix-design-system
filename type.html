@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Type Lab — Keenwiix Design System</title>
+    <meta name="description" content="Thirty-three typefaces, twelve pairings and a live preview field. A working type library for client work and product design." />
+    <link rel="canonical" href="https://keenwiix.github.io/keenwiix-design-system/type.html" />
+
+    <meta property="og:title" content="Type Lab — Keenwiix Design System" />
+    <meta property="og:description" content="Type is a voice. A working library of faces and pairings." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Anton&family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@400;700&family=Caveat:wght@400;700&family=Crimson+Pro:wght@400;700&family=DM+Sans:wght@400;600&family=DM+Serif+Display&family=Figtree:wght@400;600&family=Fraunces:wght@400;700&family=Geist:wght@400;600&family=Geist+Mono:wght@400;500&family=Gloock&family=IBM+Plex+Mono:wght@400;600&family=Inclusive+Sans:wght@400;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Lexend:wght@400;600&family=Lora:wght@400;700&family=Manrope:wght@400;600&family=Newsreader:ital@0;1&family=Onest:wght@400;600&family=Outfit:wght@400;600&family=Oswald:wght@400;600&family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600&family=Poppins:wght@400;600&family=Shantell+Sans:wght@400;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700&family=Unbounded:wght@400;600&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="ds.css" />
+    <link rel="stylesheet" href="lab.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Homepage">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Design System</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="index.html#tokens" role="menuitem">Tokens</a></li>
+                <li role="none"><a href="index.html#typography" role="menuitem">Typography</a></li>
+                <li role="none"><a href="index.html#components" role="menuitem">Components</a></li>
+                <li role="none"><a href="index.html#patterns" role="menuitem">Patterns</a></li>
+                <li role="none"><a href="lab.html" role="menuitem">Lab</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-cta">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <a href="index.html#tokens">Tokens</a>
+        <a href="index.html#typography">Typography</a>
+        <a href="index.html#components">Components</a>
+        <a href="index.html#patterns">Patterns</a>
+        <a href="lab.html">Lab</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="lab-hero" aria-label="Type Lab introduction">
+        <span class="lab-label">02 · Type Lab · Explorations, not tokens</span>
+        <h1>Type is a voice.</h1>
+        <p>
+            A working library of faces and pairings. Thirty-three typefaces across sans, serif, display, mono,
+            handwritten and accessible families. Write your own line and see it in every one of them.
+        </p>
+        <div class="lab-meta">
+            <span><strong>33</strong> typefaces</span>
+            <span class="dot-sep">·</span>
+            <span><strong>12</strong> pairings</span>
+            <span class="dot-sep">·</span>
+            <span><strong>6</strong> categories</span>
+            <span class="dot-sep">·</span>
+            <span>Live preview</span>
+        </div>
+        <p class="lab-note">All families below are available on Google Fonts. Paid typefaces are shown as references only.</p>
+    </section>
+
+    <!-- ================= TYPE LIBRARY ================= -->
+    <section class="lab-section" aria-label="Typeface library">
+        <div class="lab-section-head">
+            <span class="num">01</span>
+            <h2>The specimens.</h2>
+            <span class="aside">Edit the line below to preview it everywhere.</span>
+        </div>
+
+        <label class="lab-label" for="type-live-input">Your line, in every face</label>
+        <div class="live-input" id="type-live-input" contenteditable="true" role="textbox" aria-multiline="false" spellcheck="false">Design is how it feels.</div>
+
+        <div class="lab-toolbar">
+            <div class="lab-filter-group" id="type-filters" role="group" aria-label="Filter typefaces by category"></div>
+            <input class="search-input" id="type-search" type="search" placeholder="Search by name, category or stack…" aria-label="Search typefaces" />
+        </div>
+
+        <div class="type-grid" id="type-grid"></div>
+
+        <a class="lab-back" href="palettes.html">Previous: Color Lab <i class="fas fa-arrow-left"></i></a>
+        <a class="lab-back" href="index.html"><i class="fas fa-arrow-left"></i> Back to the system</a>
+    </section>
+
+    <!-- ================= PAIRINGS ================= -->
+    <section class="lab-section" aria-label="Type pairings">
+        <div class="lab-section-head">
+            <span class="num">02</span>
+            <h2>Pairings that work.</h2>
+            <span class="aside">One voice for the headline, one for the long read.</span>
+        </div>
+        <div class="pairings-grid" id="pairing-grid"></div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" aria-label="Call to action">
+        <div class="cta-content">
+            <span class="label">Continue</span>
+            <h2>
+                <span class="line"><span>Words need</span></span>
+                <span class="line"><span>the right voice.</span></span>
+            </h2>
+            <p>Bring a headline. We will find the type that says it properly.</p>
+            <a href="contact.html" class="btn-primary">
+                Get in touch <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="keenwiix-logo">keenwiix</span>
+                    <span class="logo-suffix">Design System</span>
+                </div>
+                <p>A system, not a style guide.</p>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>System</h4>
+                    <ul>
+                        <li><a href="index.html#tokens">Tokens</a></li>
+                        <li><a href="index.html#typography">Typography</a></li>
+                        <li><a href="index.html#components">Components</a></li>
+                        <li><a href="index.html#patterns">Patterns</a></li>
+                        <li><a href="lab.html">Lab</a></li>
+                        <li><a href="palettes.html">Color Lab</a></li>
+                        <li><a href="type.html">Type Lab</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="palettes.html">Color studies</a></li>
+                        <li><a href="type.html">Type library</a></li>
+                        <li><a href="index.html#components">Components</a></li>
+                        <li><a href="index.html#patterns">Patterns</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Collaborations</a></li>
+                        <li><a href="contact.html">Licensing questions</a></li>
+                        <li><a href="contact.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Design System. Concept project.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-progress" aria-label="Scroll to top">0%</button>
+    <div class="lab-toast" id="lab-toast" role="status" aria-live="polite"></div>
+
+    <script src="ds.js"></script>
+    <script src="lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Lab — Keenwiix Design System</title>
+    <meta name="description" content="Thirty color studies for client work. Filter by mood, copy hex or CSS variables, and preview each palette on a real interface." />
+    <link rel="canonical" href="https://keenwiix.github.io/keenwiix-design-system/palettes.html" />
+
+    <meta property="og:title" content="Color Lab — Keenwiix Design System" />
+    <meta property="og:description" content="A palette, not a moodboard." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="ds.css" />
+    <link rel="stylesheet" href="lab.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Homepage">
+                <span class="keenwiix-logo">keenwiix</span>
+                <span class="logo-suffix">Design System</span>
+            </a>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="index.html#tokens" role="menuitem">Tokens</a></li>
+                <li role="none"><a href="index.html#typography" role="menuitem">Typography</a></li>
+                <li role="none"><a href="index.html#components" role="menuitem">Components</a></li>
+                <li role="none"><a href="index.html#patterns" role="menuitem">Patterns</a></li>
+                <li role="none"><a href="lab.html" role="menuitem">Lab</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-cta">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <a href="index.html#tokens">Tokens</a>
+        <a href="index.html#typography">Typography</a>
+        <a href="index.html#components">Components</a>
+        <a href="index.html#patterns">Patterns</a>
+        <a href="lab.html">Lab</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="lab-hero" aria-label="Color Lab introduction">
+        <span class="lab-label">01 · Color Lab · Explorations, not tokens</span>
+        <h1>A palette, not a moodboard.</h1>
+        <p>
+            Thirty colour studies for client work and product ideas. Filter by mood, copy one hex or the whole set as CSS variables,
+            and see every palette applied to a real interface before you commit.
+        </p>
+        <div class="lab-meta">
+            <span><strong>30</strong> palettes</span>
+            <span class="dot-sep">·</span>
+            <span><strong>5</strong> colours each</span>
+            <span class="dot-sep">·</span>
+            <span><strong>8</strong> moods</span>
+            <span class="dot-sep">·</span>
+            <span>Click any color to copy</span>
+        </div>
+        <p class="lab-note">Explorations only. These are not part of the v1.0 core token set.</p>
+    </section>
+
+    <!-- ================= LAB ================= -->
+    <section class="lab-section" aria-label="Palette library">
+        <div class="lab-section-head">
+            <span class="num">01</span>
+            <h2>The library.</h2>
+            <span class="aside">Click a card to preview it above.</span>
+        </div>
+
+        <!-- Live preview -->
+        <div class="palette-preview" id="palette-preview" aria-label="Live palette preview">
+            <div class="preview-bars-wrap">
+                <div class="preview-bars" id="preview-bars">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="preview-name" id="preview-name">Cloud Dancer</span>
+            </div>
+            <div class="preview-ui">
+                <h3>See it on real UI.</h3>
+                <p>Buttons, badges and inputs use the active palette. Your content stays the same — only the mood changes.</p>
+                <div class="preview-row">
+                    <button class="preview-btn" type="button">Primary</button>
+                    <button class="preview-btn ghost" type="button">Secondary</button>
+                    <span class="preview-badge">Badge</span>
+                </div>
+                <input class="preview-field" type="text" value="name@example.com" aria-label="Example input" readonly />
+            </div>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="lab-toolbar">
+            <div class="lab-filter-group" id="palette-filters" role="group" aria-label="Filter palettes by mood"></div>
+            <input class="search-input" id="palette-search" type="search" placeholder="Search by name, mood or hex…" aria-label="Search palettes" />
+        </div>
+
+        <!-- Grid -->
+        <div class="palette-grid" id="palette-grid"></div>
+
+        <a class="lab-back" href="type.html">Next: Type Lab <i class="fas fa-arrow-right"></i></a>
+        <a class="lab-back" href="index.html"><i class="fas fa-arrow-left"></i> Back to the system</a>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta-section" aria-label="Call to action">
+        <div class="cta-content">
+            <span class="label">Continue</span>
+            <h2>
+                <span class="line"><span>Have a brand</span></span>
+                <span class="line"><span>in mind?</span></span>
+            </h2>
+            <p>Tell us the mood. We will find the colours that carry it.</p>
+            <a href="contact.html" class="btn-primary">
+                Get in touch <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="keenwiix-logo">keenwiix</span>
+                    <span class="logo-suffix">Design System</span>
+                </div>
+                <p>A system, not a style guide.</p>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>System</h4>
+                    <ul>
+                        <li><a href="index.html#tokens">Tokens</a></li>
+                        <li><a href="index.html#typography">Typography</a></li>
+                        <li><a href="index.html#components">Components</a></li>
+                        <li><a href="index.html#patterns">Patterns</a></li>
+                        <li><a href="lab.html">Lab</a></li>
+                        <li><a href="palettes.html">Color Lab</a></li>
+                        <li><a href="type.html">Type Lab</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="palettes.html">Color studies</a></li>
+                        <li><a href="type.html">Type library</a></li>
+                        <li><a href="index.html#components">Components</a></li>
+                        <li><a href="index.html#patterns">Patterns</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Collaborations</a></li>
+                        <li><a href="contact.html">Licensing questions</a></li>
+                        <li><a href="contact.html">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Keenwiix Design System. Concept project.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-progress" aria-label="Scroll to top">0%</button>
+    <div class="lab-toast" id="lab-toast" role="status" aria-live="polite"></div>
+
+    <script src="ds.js"></script>
+    <script src="lab.js"></script>
+</body>
+</html>
